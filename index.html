@@ -38,7 +38,7 @@
               <ul class="navbar-nav mx-lg-auto gap-lg-3 my-3 my-lg-0 align-items-lg-center">
                   <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
                   <li class="nav-item"><a class="nav-link" href="pages/especialidades.html">Especialidades</a></li>
-                  <li class="nav-item"><a class="nav-link" href="#">Quiénes somos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="pages/quienes-somos.html">Quiénes somos</a></li>
                   <li class="nav-item"><a class="nav-link" href="#">Clientes</a></li>
                   <!-- "dropdown" en el <li> es obligatorio: posiciona el menú justo debajo de "Contacto" -->
                   <li class="nav-item dropdown">
@@ -113,14 +113,7 @@
   </div>
   ══ FIN HERO v1 ══ -->
 
-  <!-- ══ HERO v2 — una columna centrada con video de fondo ══
-       Video local: img/hero-kener.mp4 (H.264 1920×1080, sin audio, 3.3 MB, 14 s).
-       Montaje del video institucional (img/video-kener-web.mp4) con tramos SIN
-       textos sobreimpresos: 0:50–1:00 (microscopio, Petri, cuarto limpio, tubos)
-       + 1:37–1:43 (pasillo de planta, maquinaria, reactor), con fundidos y
-       cierre en bucle sin salto. Franjas negras laterales del original recortadas.
-       Si el video no carga o el usuario pide "reducir movimiento", se muestra
-       el póster img/hero-kener-poster.jpg (primer cuadro del clip). -->
+  <!-- ══ HERO v2 -->
   <div class="hero hero-video" data-hero-video>
     <div class="hero-video-media" aria-hidden="true">
       <video class="hero-video-el" autoplay muted loop playsinline preload="auto"
@@ -146,15 +139,16 @@
     <a class="hero-scroll-cue" href="#sec-certificaciones" aria-label="Ir al contenido">
       <span></span>
     </a>
-  </div>
+  </div> <!-- ══ FIN HERO v2 -->
+  
   <!-- ══ VIDEO ══ -->
   <section id="sec-video" aria-label="Video institucional">
   <div class="container-xxl padding-container">
-    <div class="eyebrow">Video</div>
+    
     <div class="row g-4" style="min-height: 400px;">
-      <!-- Se agregaron d-flex y align-items-center aquí -->
       <div class="col-12 col-lg-6 d-flex align-items-center">
-        <p class="mb-0 mx-auto">Somos un laboratorio farmacéutico mexicano que combina experiencia, conocimiento y nuevas capacidades para responder con precisión a las necesidades de una salud hospitalaria en constante evolución.</p>
+        <p class="fs-3 d-block">Somos un laboratorio farmacéutico mexicano que combina experiencia, conocimiento y nuevas capacidades para responder con precisión a las necesidades de una salud hospitalaria en constante evolución.</p>
+        
       </div>
       <div class="col-12 col-lg-6 d-flex align-items-center">
         <div class="k-video" data-k-video>
@@ -172,23 +166,21 @@
   </div>
 </section>
 
-
   <!-- ══ CERTIFICACIONES Y ESTÁNDARES ══ -->
   <section id="sec-certificaciones"class="pb-5" aria-labelledby="t-cert">
     <div class="container-xxl padding-container">
       <div class="eyebrow">Certificaciones</div>
-      <div class="p-4 mt-5">
+      <h2 id="t-esp" class="k-h2">Nuestra experiencia nos respalda</h2>
+      <p class="k-lead mb-5">Certificaciones y normas que respaldan cada lote.</p>
         <div class="row g-4 align-items-center">
-          <div class="col-lg-3"><h2 id="t-cert" class="fs-5 mb-1">Nuestra experiencia nos respalda</h2><p class="small mb-0 text-muted">Certificaciones y normas que respaldan cada lote.</p></div>
-          <!-- TODO: reemplazar los sellos por los logotipos oficiales (img/certificaciones/) -->
           <div class="col-lg-9"><div class="row row-cols-2 row-cols-md-4 g-3">
-            <div class="col d-flex align-items-center gap-3"><img src="img/logo-cofepris.png" width="72px" height="auto" alt="COFEPRIS"><span class="small fw-medium">Certificación COFEPRIS en todos los procesos</span></div>
-            <div class="col d-flex align-items-center gap-3"><img src="img/bpf-gvp-mra9napg.png" width="64px" height="64px" alt="BPF"><span class="small fw-medium">Buenas Prácticas de Fabricación (BPF)</span></div>
-            <div class="col d-flex align-items-center gap-3"><img src="img/iso-9001-certified-logo.png" width="80px" height="80px" alt="ISO-9001"><span class="small fw-medium">Gestión de calidad</span></div>
-            <div class="col d-flex align-items-center gap-3"><img src="img/isoiec_17025-mra9fup5-sin-fondo.png" width="128px" height="64px" alt="ISO-/IEC"></span><span class="small fw-medium">Laboratorio acreditado</span></div>
-          </div></div>
+            <div class="col d-flex align-items-center gap-3"><img src="img/logo-cofepris.png" width="120px" height="auto" alt="Certificación COFEPRIS en todos los procesos"><span class="small fw-medium"></span></div>
+            <div class="col d-flex align-items-center gap-3"><img src="img/bpf-gvp-mra9napg.png" width="110px" height="auto" alt="Buenas Prácticas de Fabricación (BPF)"><span class="small fw-medium"></span></div>
+            <div class="col d-flex align-items-center gap-3"><img src="img/iso-9001-certified-logo.png" width="140px" height="auto" alt="Certificación ISO-9001"><span class="small fw-medium"></span></div>
+            <div class="col d-flex align-items-center gap-3"><img src="img/isoiec_17025-mra9fup5-sin-fondo.png" width="200px" height="auto" alt="Certificación ISO-/IEC"></span><span class="small fw-medium"></span></div>
+          </div>
         </div>
-      </div>
+        </div>
     </div>
   </section>
 
@@ -212,7 +204,7 @@
         </div>
         <div class="col-lg-4">
           <div class="card card-secondary border-0 shadow-sm rounded-4 p-5 my-4">
-            <h3 class="mb-2">Analgesia</h3>
+            <h3 class="mb-2">Analgesia / Dolor</h3>
             <p class="text-muted mb-4" style="max-width:340px">Soluciones farmacéuticas para acompañar el manejo del dolor en distintos contextos de la práctica médica.</p>
             <div class="text-end">
               <img src="img/Iconos-Kener_2/icono-analgesia-v2.png" alt="">
@@ -226,13 +218,66 @@
             <p class="text-muted mb-4" style="max-width:340px">Soluciones farmacéuticas para contextos clínicos que requieren atención oportuna y capacidad de respuesta.</p>
             <div class="text-end">
               <img src="img/Iconos-Kener_2/icono-antiinfecciosos-v2.png" alt="">
-              <a href="#analgecia" class="link-primary d-block">Saber más <i class="bi bi-arrow-right-short"></i></a>
+              <a href="#infectologia" class="link-primary d-block">Saber más <i class="bi bi-arrow-right-short"></i></a>
             </div>
           </div>
         </div> 
       </div>
       
-      <div class="text-center mt-5"><a href="especialidades.html" class="btn btn-outline-primary rounded-pill px-4">Ver todas las especialidades <i class="bi bi-arrow-right-short"></i></a></div>
+      <div class="text-center mt-5"><a href="pages/especialidades.html" class="btn btn-outline-primary rounded-pill px-4">Ver todas las especialidades <i class="bi bi-arrow-right-short"></i></a></div>
+    </div>
+  </section>
+
+  <!-- ══ NUEVOS LANZAMIENTOS ══
+       Contenido exclusivo para usuarios registrados (profesionales de la salud).
+       PENDIENTE: ocultar/mostrar según la sesión. El atributo data-requires-auth
+       marca la sección para que la lógica de acceso la controle después. -->
+  <section id="sec-lanzamientos" class="k-launches" aria-labelledby="t-lanzamientos" data-requires-auth>
+    <div class="container-xxl padding-container">
+      <div class="eyebrow eyebrow--light">Nuevos lanzamientos</div>
+      <h2 id="t-lanzamientos" class="text-white">Lo más reciente de nuestro portafolio</h2>
+      <div class="row g-4 mt-2">
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="k-product">
+            <span class="badge rounded-pill esp-antihemorragico">Antihemorrágico</span>
+            <img src="img/imagenes-producto/Hemostrin 3_4.png" class="k-product-img" alt="Hemostrin®, ácido tranexámico, solución inyectable" loading="lazy">
+            <h3 class="k-product-name">Hemostrin®</h3>
+            <p class="k-product-active">Ácido tranexámico</p>
+            <p class="k-product-pres">Solución inyectable 100 mg/mL</p>
+            <div class="k-product-foot">
+              <small>Reg. No. 254M2025 SSA IV</small>
+              <a href="pages/especialidad/antihemorragico/info-hemostrin.html" class="link-primary">Ver detalles <i class="bi bi-arrow-right-short"></i></a>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="k-product">
+            <span class="badge rounded-pill esp-oncologia">Oncología</span>
+            <img src="img/imagenes-producto/Prequim-F 3_4.png" class="k-product-img" alt="Prequim-F®, fosaprepitant, solución inyectable" loading="lazy">
+            <h3 class="k-product-name">Prequim-F®</h3>
+            <p class="k-product-active">Fosaprepitant</p>
+            <p class="k-product-pres">Solución inyectable 150 mg/mL</p>
+            <div class="k-product-foot">
+              <small>Reg. No. 259M2025 SSA IV</small>
+              <span class="k-product-soon">Ficha próximamente</span><!-- TODO: enlazar ficha del producto -->
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="k-product">
+            <span class="badge rounded-pill esp-gastrointestinal">Gastrointestinal</span>
+            <img src="img/imagenes-producto/Prezolax 3-4.png" class="k-product-img" alt="Prezolax®, omeprazol, solución inyectable" loading="lazy">
+            <h3 class="k-product-name">Prezolax®</h3>
+            <p class="k-product-active">Omeprazol</p>
+            <p class="k-product-pres">Solución inyectable 40 mg/10 mL</p>
+            <div class="k-product-foot">
+              <small>Reg. No. 259M2025 SSA IV</small>
+              <span class="k-product-soon">Ficha próximamente</span><!-- TODO: enlazar ficha del producto -->
+            </div>
+          </article>
+        </div>
+      </div>
+      <p class="k-launches-note"><i class="bi bi-info-circle"></i> Acceso exclusivo para profesionales de la salud.</p>
     </div>
   </section>
 
@@ -289,64 +334,69 @@
     </div>
   </section>
 
-  <!-- ══ QUIÉNES SOMOS ══ -->
-  <section id="quienes-somos">
+  <!-- ══ QUIÉNES SOMOS ══
+       Misma línea del tiempo alternada que pages/quienes-somos.html (.k-timeline):
+       los eventos alternan izquierda / derecha y aparecen en orden al hacer scroll. -->
+  <section id="quienes-somos" aria-labelledby="t-quienes">
     <div class="container-xxl padding-container">
-      <div class="eyebrow">Quiénes somos</div>
-      <h2>Más de tres décadas impulsando la salud en México</h2>
-        <p>Laboratorios Kener combina experiencia, innovación y manufactura nacional para ofrecer un portafolio farmacéutico de alta calidad, a la altura de las exigencias del sector hospitalario privado y de los profesionales de la salud comprometidos con la excelencia clínica.</p>
-      <div class="row g-5 padding-section">
+      <div class="row g-5 align-items-center">
         <div class="col-lg-6">
-          <div class="team-photo"><img src="img/team-people-laboratory.jpg" alt="Equipo de Laboratorios Kener en planta"></div>
+          <div class="eyebrow">Quiénes somos</div>
+          <h2 id="t-quienes">Más de seis décadas impulsando la salud en México</h2>
+          <p>Laboratorios Kener combina experiencia, innovación y manufactura nacional para ofrecer un portafolio farmacéutico de alta calidad, a la altura de las exigencias del sector hospitalario privado y de los profesionales de la salud comprometidos con la excelencia clínica.</p>
         </div>
         <div class="col-lg-6">
-          <!-- Agregamos la clase 'timeline-section' o limpiamos la etiqueta -->
-          <ol class="timeline list-unstyled">
-            <li>
-              <b>1960 - Fundación de grupo Kener</b>
-              <p class="mb-0">Naciendo con el compromiso de ofrecer soluciones farmacéuticas de calidad para el sector salud.</p>
-            </li>
-            <li>
-              <b>1985</b>
-              <p class="mb-0">Kener incursiona como proveedor del sector gobierno.</p>
-            </li>
-            <li>
-              <b>2004</b>
-              <p class="mb-0">Kener realiza ña primera exportación de medicamentos.</p>
-            </li>
-            <li>
-              <b>2010</b>
-              <p class="mb-0">50 aniversario y apertura de nave de producción para medicamentos orales y cefalosporínicos.</p>
-            </li>
-            <li>
-              <b>2024</b>
-              <p class="mb-0">Kener se incorpora a Grupo Vazol, fortaleciendo su misión de preservar, extender y mejorar vidas.</p>
-            </li>
-            <li>
-              <b>2026</b>
-              <p class="mb-0">Inaguración de nuevas oficinas corporativas, para fomentar una cultura y talento de excelencia.</p>
-            </li>
-          </ol>
+          <div class="team-photo team-photo--wide"><img src="img/team-people-laboratory.jpg" alt="Equipo de Laboratorios Kener en planta"></div>
         </div>
       </div>
+      <ol class="k-timeline">
+        <li class="k-tl-item">
+          <span class="k-tl-year">1960</span>
+          <h3 class="k-tl-title">Fundación de Grupo Kener</h3>
+          <p>Nace con el compromiso de ofrecer soluciones farmacéuticas de calidad para el sector salud.</p>
+        </li>
+        <li class="k-tl-item">
+          <span class="k-tl-year">1985</span>
+          <p>Kener incursiona como proveedor del sector gobierno.</p>
+        </li>
+        <li class="k-tl-item">
+          <span class="k-tl-year">2004</span>
+          <p>Kener realiza su primera exportación de medicamentos.</p>
+        </li>
+        <li class="k-tl-item">
+          <span class="k-tl-year">2010</span>
+          <h3 class="k-tl-title">Kener celebra su 50 aniversario</h3>
+          <p>Apertura de una nave de producción para medicamentos orales y cefalosporínicos.</p>
+        </li>
+        <li class="k-tl-item">
+          <span class="k-tl-year">2024</span>
+          <p>Kener se incorpora a Grupo Vazol, fortaleciendo su misión de preservar, extender y mejorar vidas.</p>
+        </li>
+        <li class="k-tl-item">
+          <span class="k-tl-year">2026</span>
+          <p>Inauguración de nuevas oficinas corporativas para fomentar una cultura y un talento de excelencia.</p>
+        </li>
+      </ol>
+      <h3>Valores institucionales</h3>
       <div class="row g-4 mt-4">
-        <div class="col-lg-4 col-sm-6 value"><div class="ic"><img src="img/icono-innovacion.png" width="32px" height="32px" alt=""></div><h3>Innovación</h3><p class=" text-muted">Nuevas capacidades para necesidades clínicas que cambian.</p></div>
-        <div class="col-lg-4 col-sm-6 value"><div class="ic"><img src="img/icono-calidad.png" width="32px" height="32px" alt=""></div><h3>Calidad</h3><p class="text-muted">Trazabilidad lote a lote en cada proceso.</p></div>
-        <div class="col-lg-4 col-sm-6 value"><div class="ic"><img src="img/icono-eficiencia.png" width="32px" height="32px" alt=""></div><h3>Eficiencia</h3><p class="text-muted">Respuesta oportuna para el entorno hospitalario.</p></div>
-        <div class="col-lg-6 col-sm-6 value"><div class="ic"><img src="img/icono-honestidad.png" width="32px" height="32px" alt=""></div><h3>Honestidad</h3><p class="text-muted">Información clara y sustentada.</p></div>
-        <div class="col-lg-6 col-sm-6 value"><div class="ic"><img src="img/icono-trabajo.png" width="32px" height="32px" alt=""></div><h3>Trabajo</h3><p class="text-muted">De forma colaborativa y constructiva.</p></div>
+        <div class="col-lg-4 col-sm-6 value"><div class="ic"><img src="img/icono-innovacion.png" width="50px" height="50px" alt=""></div><h3>Innovación</h3><p class=" text-muted">Nuevas capacidades para necesidades clínicas que cambian.</p></div>
+        <div class="col-lg-4 col-sm-6 value"><div class="ic"><img src="img/icono-calidad.png" width="50px" height="50px" alt=""></div><h3>Calidad</h3><p class="text-muted">Trazabilidad lote a lote en cada proceso.</p></div>
+        <div class="col-lg-4 col-sm-6 value"><div class="ic"><img src="img/icono-eficiencia.png" width="50px" height="50px" alt=""></div><h3>Eficiencia</h3><p class="text-muted">Respuesta oportuna para el entorno hospitalario.</p></div>
+        <div class="col-lg-6 col-sm-6 value"><div class="ic"><img src="img/icono-honestidad.png" width="50px" height="50px" alt=""></div><h3>Honestidad</h3><p class="text-muted">Información clara y sustentada.</p></div>
+        <div class="col-lg-6 col-md-12 col-sm-6 value"><div class="ic"><img src="img/icono-trabajo.png" width="50px" height="50px" alt=""></div><h3>Trabajo</h3><p class="text-muted">De forma colaborativa y constructiva.</p></div>
       </div>
-      <div class="text-center mt-5"><a href="quienes-somos.html" class="btn btn-outline-primary rounded-pill px-4">Saber más <i class="bi bi-arrow-right-short"></i></a></div>
+      <div class="text-center mt-5"><a href="pages/quienes-somos.html" class="btn btn-outline-primary rounded-pill px-4">Conoce más sobre Kener <i class="bi bi-arrow-right-short"></i></a></div>
     </div>
   </section>
 
-  <!-- ══ CTA PORTAFOLIO / CATÁLOGO ══ -->
+  <!-- ══ CTA CATÁLOGO PRODUCTOS ══ -->
   <section class="cta-cat" aria-labelledby="t-cat">
     <div class="container-xxl padding-cta">
       <div class="row g-4 align-items-center">
         <div class="col-lg-8">
           <h3 id="t-cat" class="fs-3 mb-2 text-white">Conoce las soluciones farmacéuticas que respaldan nuestra especialización.</h3>
-          <p class="mb-0 text-white" style="max-width:620px;opacity:.85">Consulta presentaciones, formulaciones y fichas técnicas de nuestro portafolio. Acceso exclusivo para profesionales de la salud. </p>
+          <p class="mb-0 text-white" style="max-width:620px;opacity:.85">Consulta presentaciones, formulaciones y fichas técnicas de nuestro portafolio.</p> 
+          <p><i class="bi bi-info-circle"></i> Acceso exclusivo para profesionales de la salud. </p>
           <small class="text-white">Puedes consultar el portafolio completo de Kener mediante un breve registro de acceso.</small>
         </div>
         <div class="col-lg-4 text-lg-end"><a href="pages/registro.html" class="btn btn-light rounded-pill px-4 py-2">Descargar catálogo <i class="bi bi-download me-1"></i></a></div>
@@ -558,7 +608,7 @@
   <footer class="k-footer">
     <div class="container-xxl">
       <div class="row g-4">
-        <div class="col-6 col-lg-3"><h4>Conoce Kener</h4><ul><li><a href="quienes-somos.html">Quiénes somos</a></li><li><a href="especialidades.html">Especialidades</a></li><li><a href="portafolio.html">Portafolio</a></li><li><a href="eventos.html">Eventos</a></li><li><a href="noticias.html">Noticias / Prensa</a></li></ul></div>
+        <div class="col-6 col-lg-3"><h4>Conoce Kener</h4><ul><li><a href="pages/quienes-somos.html">Quiénes somos</a></li><li><a href="pages/especialidades.html">Especialidades</a></li><li><a href="portafolio.html">Portafolio</a></li><li><a href="eventos.html">Eventos</a></li><li><a href="noticias.html">Noticias / Prensa</a></li></ul></div>
         <div class="col-6 col-lg-3"><h4>Atención</h4><ul><li><a href="#contacto">Contacto clínico</a></li><li><a href="farmacovigilancia.html">Farmacovigilancia</a></li><li><a href="bolsa-de-trabajo.html">Talento Kener</a></li><li><a href="#" target="_blank" rel="noopener">Portal de proveedores</a></li><li><a href="aviso-de-privacidad.html">Aviso de privacidad</a></li></ul></div>
         <div class="col-lg-6 text-lg-end">
           <img src="img/logo/Logo Kener (2).svg" alt="Laboratorios Kener" style="height:56px;width:auto" class="mb-3">

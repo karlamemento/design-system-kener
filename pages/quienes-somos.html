@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laboratorios Kener — Quiénes somos</title>
+<meta name="description" content="Laboratorio farmacéutico mexicano desde 1960. Soluciones de alta especialidad para el sector hospitalario, con cumplimiento COFEPRIS.">
+<link rel="icon" type="image/jpeg" href="../img/favicon.jpg">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<!-- Orden importa: tokens/marca → estilos de la home -->
+<link href="../css/kener-styles.css" rel="stylesheet">
+<link href="../css/kener-motion.css" rel="stylesheet">
+<!-- Movimiento: activa los estados iniciales antes del primer pintado.
+     Respeta "reducir movimiento"; si kener-motion.js no carga, el contenido se muestra igual. -->
+<script>
+(function(d){var r=d.documentElement;
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  r.classList.add('js-motion');
+  try{if(!sessionStorage.getItem('kener-intro')){r.classList.add('k-intro');sessionStorage.setItem('kener-intro','1');}}catch(e){}
+  setTimeout(function(){if(!window.KenerMotion){r.classList.remove('js-motion','k-intro');}},4000);
+})(document);
+</script>
+</head>
+<body>
+  <!-- ══ NAV ══ -->
+  <header class="sticky-top">
+      <nav class="navbar navbar-expand-lg py-2 border-bottom k-nav" aria-label="Principal">
+          <div class="container-fluid px-4 py-2">
+              <a class="navbar-brand" href="../index.html"><img src="../img/logo/Logo Kener (2).svg" alt="Laboratorios Kener"></a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+              <div class="collapse navbar-collapse" id="navMain">
+              <ul class="navbar-nav mx-lg-auto gap-lg-3 my-3 my-lg-0 align-items-lg-center">
+                  <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../pages/especialidades.html">Especialidades</a></li>
+                  <li class="nav-item"><a class="nav-link active" aria-current="page" href="../pages/quienes-somos.html">Quiénes somos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#">Clientes</a></li>
+                  <!-- "dropdown" en el <li> es obligatorio: posiciona el menú justo debajo de "Contacto" -->
+                  <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navContacto" role="button" data-bs-toggle="dropdown" aria-expanded="false">Contacto</a>
+                    <ul class="dropdown-menu k-dropdown" aria-labelledby="navContacto">
+                      <li><a class="dropdown-item" href="#">Clientes</a></li>
+                      <li><a class="dropdown-item" href="#">Nuevos Negocios</a></li>
+                      <li><a class="dropdown-item" href="#">Talento Kener</a></li>
+                      <li><hr class="dropdown-divider"></li>
+                      <li><a class="dropdown-item k-dropdown-portal" href="https://kener-proveedores.com.mx/usuario/login" target="_blank" rel="noopener">Portal Proveedores <i class="bi bi-box-arrow-up-right small"></i></a></li>
+                    </ul>
+                  </li>
+                  <li class="nav-item"><a class="nav-link nav-link-portal" href="../pages/login.html">Iniciar Sesión <i class="bi bi-box-arrow-in-right"></i></a></li>
+              </ul>
+              <a href="#" class="btn btn-gradient rounded-pill px-4">Farmacovigilancia <i class="bi bi-arrow-right-short"></i></a>
+              </div>
+          </div>
+      </nav>
+  </header>
+
+  <main id="quienes-somos">
+
+  <!-- ══ HERO ══ -->
+  <section class="hero hero-page" aria-labelledby="t-hero">
+    <div class="container-xxl">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-6">
+          <div class="eyebrow">Quiénes somos</div>
+          <h1 id="t-hero" class="mb-4">Desde 1960 <span class="fs-2 d-block">crecemos con la ciencia y avanzamos con la vida.</span></h1>
+          <p>Laboratorios Kener combina experiencia, innovación y manufactura nacional para ofrecer un portafolio farmacéutico de alta calidad, a la altura de las exigencias del sector hospitalario privado y de los profesionales de la salud comprometidos con la excelencia clínica.</p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#contacto" class="btn btn-primary rounded-pill px-4 py-2">Contacto <i class="bi bi-arrow-down-short"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="position-relative">
+            <div class="glass-card glass-bg shadow-sm text-primary p-2 my-4 element-z-index t-top">
+              <div class="d-flex align-items-center gap-3">
+                <span class="hero-chip-ic border-sky"><i class="bi bi-people-fill"></i></span>
+                <div class="fw-bold">
+                  <span class="card-title mb-1 fs-6">+1000</span>
+                  <p class="mb-0 small opacity-75">Colaboradores expertos</p>
+                </div>
+              </div>
+            </div>
+            <div class="frame m-0"><img src="../img/duo-laboratorio.jpg" alt="Profesionales de laboratorio analizando una muestra"></div>
+            <div class="glass-card glass-bg shadow-sm text-primary p-2 my-4 element-z-index t-bot">
+              <div class="d-flex align-items-center gap-3">
+                <span class="hero-chip-ic border-aqua"><i class="bi bi-h-circle-fill"></i></span>
+                <div class="fw-bold">
+                  <span class="card-title mb-1 fs-6">+140</span>
+                  <p class="mb-0 small opacity-75">Hospitales atendidos</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ EVOLUCIÓN DE KENER (línea del tiempo) ══
+       Una sola lista en orden cronológico: en escritorio los eventos alternan
+       izquierda / derecha automáticamente (nth-child) y la línea central se
+       "llena" con el scroll revelando cada evento en orden. En móvil se apilan
+       a la derecha de la línea. Para agregar un hito basta con añadir un <li>. -->
+  <section id="sec-evolucion" aria-labelledby="t-evolucion">
+    <div class="container-xxl padding-container">
+      <div class="eyebrow">Evolución de Kener</div>
+      <h2 id="t-evolucion">Más de seis décadas impulsando la salud en México</h2>
+      <ol class="k-timeline">
+            <li class="k-tl-item">
+              <span class="k-tl-year">1960</span>
+              <h3 class="k-tl-title">Fundación de Grupo Kener</h3>
+              <p>Nace con el compromiso de ofrecer soluciones farmacéuticas de calidad para el sector salud.</p>
+            </li>
+            <li class="k-tl-item">
+              <span class="k-tl-year">1975</span>
+              <p>Inauguración del nuevo centro de producción Kener, con instalaciones y equipos más modernos.</p>
+            </li>
+            <li class="k-tl-item">
+              <span class="k-tl-year">1985</span>
+              <p>Kener incursiona como proveedor del sector gobierno.</p>
+            </li>
+            <li class="k-tl-item">
+              <span class="k-tl-year">1989</span>
+              <p>Kener adquiere Precimex, compañía de inyectables pionera en México.</p>
+            </li>
+            <li class="k-tl-item">
+              <span class="k-tl-year">1999</span>
+              <p>Expansión y reubicación de nuestras instalaciones en Toluca, optimizando operaciones y mejorando nuestra logística.</p>
+            </li>
+            <li class="k-tl-item">
+              <span class="k-tl-year">2004</span>
+              <p>Kener realiza su primera exportación de medicamentos.</p>
+            </li>
+            <li class="k-tl-item">
+              <span class="k-tl-year">2010</span>
+              <h3 class="k-tl-title">Kener celebra su 50 aniversario</h3>
+              <p>Apertura de una nueva nave de producción para medicamentos orales y cefalosporínicos, ampliando nuestra capacidad de fabricación especializada.</p>
+            </li>
+            <li class="k-tl-item">
+              <span class="k-tl-year">2015</span>
+              <p>Grupo Kener incorpora nuevos equipos de alta tecnología, elevando su capacidad de producción.</p>
+            </li>
+            <li class="k-tl-item">
+              <span class="k-tl-year">2017</span>
+              <p>Inauguración de nuevas oficinas corporativas para fomentar una cultura y un talento de excelencia.</p>
+            </li>
+            <li class="k-tl-item">
+              <span class="k-tl-year">2020</span>
+              <p>Apertura de una nueva área de producción de inyectables (ámpulas y liofilizados) de última generación.</p>
+            </li>
+            <li class="k-tl-item">
+              <span class="k-tl-year">2022</span>
+              <p>Apertura de nuevas naves de producción de inyectables (ámpulas) y oftálmicos de última generación.</p>
+            </li>
+            <li class="k-tl-item">
+              <span class="k-tl-year">2024</span>
+              <p>Kener se incorpora a Grupo Vazol, fortaleciendo su misión de preservar, extender y mejorar vidas.</p>
+            </li>
+            <li class="k-tl-item">
+              <span class="k-tl-year">2025</span>
+              <p>Expansión de la planta productiva con la mayor y mejor tecnología disponible a nivel mundial.</p>
+            </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ══ MISIÓN | VISIÓN | VALORES ══ -->
+  <section id="sec-valores" aria-label="Valores institucionales">
+    <div class="container-xxl padding-container">
+      <div class="eyebrow">Valores institucionales</div>
+      <div class="row g-4 mt-2">
+        <div class="col-12 col-md-5 col-lg-6">
+          <div class="k-statement card-secondary border-left-sky">
+            <h3>Misión</h3>
+            <p>Desarrollamos soluciones clínicas hospitalarias a través de un portafolio integral de medicamentos y servicios innovadores, respaldados por la <b>excelencia operativa</b>, la <b>calidad</b> y un abastecimiento confiable.</p>
+          </div>
+          <div class="k-statement card-secondary border-left-sky">
+            <h3>Visión</h3>
+            <p><b>Liderar</b> el ecosistema hospitalario como el socio estratégico, mediante soluciones clínicas integrales que mejoran los resultados del paciente desde el primer contacto, optimizando la cadena de valor.</p>
+          </div>
+          <div class="k-statement card-secondary border-left-sky">
+            <h3>Propósito</h3>
+            <p><b>En Kener</b> creemos que la <b>salud y el bienestar de las personas son fundamentales</b> para fomentar el desarrollo humano, social y económico; por ello, elaboramos medicamentos inyectables innovadores y eficaces, de la más alta calidad.</p>
+          </div>
+        </div>
+        <div class="col-12 col-md-7 col-lg-6">
+          <ul class="k-values">
+            <li><span class="ic"><img src="../img/icono-innovacion.png" width="50" height="50" alt=""></span>
+              <div><h3>Innovación</h3><p>Ponemos al cliente en el centro para desarrollar productos y servicios que resuelvan sus necesidades, impulsando la mejora continua.</p></div></li>
+            <li><span class="ic"><img src="../img/icono-calidad.png" width="50" height="50" alt=""></span>
+              <div><h3>Calidad</h3><p>Agregamos valor a través de productos y servicios diferenciados y de la más alta calidad.</p><p>Atraemos al mejor talento para lograr los mejores resultados.</p></div></li>
+            <li><span class="ic"><img src="../img/icono-eficiencia.png" width="50" height="50" alt=""></span>
+              <div><h3>Eficiencia</h3><p>Cuidamos y optimizamos el uso de los recursos.</p><p>Ejecutamos con rapidez.</p><p>Priorizamos (80/20).</p><p>Somos pragmáticos: nos enfocamos en la solución.</p></div></li>
+            <li><span class="ic"><img src="../img/icono-trabajo.png" width="50" height="50" alt=""></span>
+              <div><h3>Trabajo</h3><p>Nos apasiona lo que hacemos y lo hacemos con compromiso para lograr la excelencia.</p><p>Actuamos con responsabilidad y confidencialidad.</p><p>Inspiramos, retamos y desarrollamos a los líderes.</p><p>Trabajamos y comunicamos de forma colaborativa y constructiva.</p></div></li>
+            <li><span class="ic"><img src="../img/icono-honestidad.png" width="50" height="50" alt=""></span>
+              <div><h3>Honestidad</h3><p>Actuamos de forma ética, transparente y respetuosa.</p><p>Decimos lo que tenemos que decir, no lo que quieren oír.</p><p>Reconocemos nuestros errores.</p></div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ EQUIPO KENER ══ -->
+  <section id="sec-equipo-kener" aria-labelledby="t-equipo">
+    <div class="container-xxl padding-container">
+      <div class="eyebrow">Equipo Kener</div>
+      <h2 id="t-equipo" class="k-h2">Lorem ipsum, dolor sit amet consectetur adipisicing elit.</h2>
+      <p class="k-lead mb-5">Maxime veritatis ducimus id esse laudantium consequuntur deleniti labore, quidem, earum dolorem nam, vero veniam similique impedit accusantium. Dolore earum doloribus tempora.</p>
+      <div class="row g-4">
+        <div class="col-12 col-md-4 col-lg-3">
+          <h3 class="k-team-group">Presidencia Corporativa</h3>
+          <article class="card card-secondary k-team-card">
+            <img src="../img/CEO-Kener.jpg" class="k-team-photo" alt="Lic. Olegario Vázquez">
+            <div class="card-body">
+              <h4 class="k-team-name">Lic. Olegario Vázquez</h4>
+              <p class="k-team-role">Presidente de Grupo Vazol</p>
+              <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+              <div class="k-team-social">
+                <a href="#" class="btn btn-outline-primary rounded-pill" aria-label="LinkedIn de Lic. Olegario Vázquez"><i class="bi bi-linkedin"></i></a>
+                <a href="#" class="btn btn-outline-primary rounded-pill" aria-label="Facebook de Lic. Olegario Vázquez"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="btn btn-outline-primary rounded-pill" aria-label="Instagram de Lic. Olegario Vázquez"><i class="bi bi-instagram"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-8 col-lg-9">
+          <h3 class="k-team-group">Equipo Directivo</h3>
+          <div class="row g-4">
+              <div class="col-lg-6">
+                <article class="card card-secondary k-team-card k-team-card--h">
+                  <img src="../img/CEO-Kener.jpg" class="k-team-photo" alt="Lic. Federico Prince">
+                  <div class="card-body">
+                    <h4 class="k-team-name">Lic. Federico Prince</h4>
+                    <p class="k-team-role">CEO | Director General</p>
+                    <p class="card-text">Lorem ipsum dolor sit amet consectetur.</p>
+                    <div class="k-team-social">
+                <a href="#" class="btn btn-outline-primary rounded-pill" aria-label="LinkedIn de Lic. Federico Prince"><i class="bi bi-linkedin"></i></a>
+                <a href="#" class="btn btn-outline-primary rounded-pill" aria-label="Facebook de Lic. Federico Prince"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="btn btn-outline-primary rounded-pill" aria-label="Instagram de Lic. Federico Prince"><i class="bi bi-instagram"></i></a>
+              </div>
+                  </div>
+                </article>
+              </div>
+              <div class="col-lg-6">
+                <article class="card card-secondary k-team-card k-team-card--h">
+                  <img src="../img/CEO-Kener.jpg" class="k-team-photo" alt="Lic. Sergio Nava">
+                  <div class="card-body">
+                    <h4 class="k-team-name">Lic. Sergio Nava</h4>
+                    <p class="k-team-role">Director de Finanzas y Administración</p>
+                    <p class="card-text">Lorem ipsum dolor sit amet consectetur.</p>
+                    <div class="k-team-social">
+                <a href="#" class="btn btn-outline-primary rounded-pill" aria-label="LinkedIn de Lic. Sergio Nava"><i class="bi bi-linkedin"></i></a>
+                <a href="#" class="btn btn-outline-primary rounded-pill" aria-label="Facebook de Lic. Sergio Nava"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="btn btn-outline-primary rounded-pill" aria-label="Instagram de Lic. Sergio Nava"><i class="bi bi-instagram"></i></a>
+              </div>
+                  </div>
+                </article>
+              </div>
+              <div class="col-lg-6">
+                <article class="card card-secondary k-team-card k-team-card--h">
+                  <img src="../img/CEO-Kener.jpg" class="k-team-photo" alt="Lic. Ricardo Long">
+                  <div class="card-body">
+                    <h4 class="k-team-name">Lic. Ricardo Long</h4>
+                    <p class="k-team-role">Director Comercial | Ventas</p>
+                    <p class="card-text">Lorem ipsum dolor sit amet consectetur.</p>
+                    <div class="k-team-social">
+                <a href="#" class="btn btn-outline-primary rounded-pill" aria-label="LinkedIn de Lic. Ricardo Long"><i class="bi bi-linkedin"></i></a>
+                <a href="#" class="btn btn-outline-primary rounded-pill" aria-label="Facebook de Lic. Ricardo Long"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="btn btn-outline-primary rounded-pill" aria-label="Instagram de Lic. Ricardo Long"><i class="bi bi-instagram"></i></a>
+              </div>
+                  </div>
+                </article>
+              </div>
+              <div class="col-lg-6">
+                <article class="card card-secondary k-team-card k-team-card--h">
+                  <img src="../img/CEO-Kener.jpg" class="k-team-photo" alt="Ing. Jaime Sánchez Ramírez">
+                  <div class="card-body">
+                    <h4 class="k-team-name">Ing. Jaime Sánchez Ramírez</h4>
+                    <p class="k-team-role">CIO | Director de Tecnologías de Información</p>
+                    <p class="card-text">Lorem ipsum dolor sit amet consectetur.</p>
+                    <div class="k-team-social">
+                <a href="#" class="btn btn-outline-primary rounded-pill" aria-label="LinkedIn de Ing. Jaime Sánchez Ramírez"><i class="bi bi-linkedin"></i></a>
+                <a href="#" class="btn btn-outline-primary rounded-pill" aria-label="Facebook de Ing. Jaime Sánchez Ramírez"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="btn btn-outline-primary rounded-pill" aria-label="Instagram de Ing. Jaime Sánchez Ramírez"><i class="bi bi-instagram"></i></a>
+              </div>
+                  </div>
+                </article>
+              </div>
+              <div class="col-lg-6">
+                <article class="card card-secondary k-team-card k-team-card--h">
+                  <img src="../img/CEO-Woman.jpg" class="k-team-photo" alt="Lic. Araceli Pérez">
+                  <div class="card-body">
+                    <h4 class="k-team-name">Lic. Araceli Pérez</h4>
+                    <p class="k-team-role">Directora de Nuevos Negocios</p>
+                    <p class="card-text">Lorem ipsum dolor sit amet consectetur.</p>
+                    <div class="k-team-social">
+                <a href="#" class="btn btn-outline-primary rounded-pill" aria-label="LinkedIn de Lic. Araceli Pérez"><i class="bi bi-linkedin"></i></a>
+                <a href="#" class="btn btn-outline-primary rounded-pill" aria-label="Facebook de Lic. Araceli Pérez"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="btn btn-outline-primary rounded-pill" aria-label="Instagram de Lic. Araceli Pérez"><i class="bi bi-instagram"></i></a>
+              </div>
+                  </div>
+                </article>
+              </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ LOGROS Y RESULTADOS ══ -->
+  <section id="logros" aria-labelledby="t-logros">
+    <div class="container-xxl padding-container">
+      <div class="eyebrow">Logros y resultados</div>
+      <h2 id="t-logros">Capacidades que respaldan nuestra evolución</h2>
+      <p class="k-lead mb-5">Combinamos experiencia, talento, manufactura y presencia nacional para responder a las necesidades de un entorno hospitalario cada vez más exigente.</p>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-4"><div class="card-rounded-white shadow-sm stat"><div class="n" data-target="88">+0</div><h3>Productos registrados</h3><p class="small text-muted mb-0">Con registro sanitario COFEPRIS vigente.</p></div></div>
+        <div class="col-md-4"><div class="card-rounded-white shadow-sm stat"><div class="n" data-target="1000">+0</div><h3>Hospitales públicos y privados</h3><p class="small text-muted mb-0">Atendidos con distribución a nivel nacional.</p></div></div>
+        <div class="col-md-4"><div class="card-rounded-white shadow-sm stat"><div class="n" data-target="500">+0</div><h3>Colaboradores</h3><p class="small text-muted mb-0">Al servicio de la salud hospitalaria en México.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ MANUFACTURA ══ -->
+  <section id="sec-manufactura" aria-labelledby="t-manufactura">
+    <div class="container-xxl padding-container">
+      <div class="eyebrow">Manufactura</div>
+      <h2 id="t-manufactura" class="k-h2 mb-4">Lorem ipsum, dolor sit amet consectetur adipisicing elit.</h2>
+      <div class="row g-4">
+        <div class="col-12 col-md-6">
+          <div class="k-feature">
+            <span class="k-feature-ic border-aqua"><i class="bi bi-prescription"></i></span>
+            <div>
+              <h3 class="k-feature-title">Productos inyectables estériles y de uso hospitalario</h3>
+              <p>Soluciones en viales y ampolletas, productos liofilizados y medicamentos de uso hospitalario en áreas especializadas.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <div class="k-feature">
+            <span class="k-feature-ic border-aqua"><i class="bi bi-hospital"></i></span>
+            <div>
+              <h3 class="k-feature-title">Lorem ipsum, dolor sit amet consectetur adipisicing elit.</h3>
+              <p>Maxime veritatis ducimus id esse laudantium consequuntur deleniti labore, quidem, earum dolorem nam.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <div class="k-feature">
+            <span class="k-feature-ic border-aqua"><i class="bi bi-capsule"></i></span>
+            <div>
+              <h3 class="k-feature-title">Lorem ipsum, dolor sit amet consectetur adipisicing elit.</h3>
+              <p>Maxime veritatis ducimus id esse laudantium consequuntur deleniti labore, quidem, earum dolorem nam.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <div class="k-feature">
+            <span class="k-feature-ic border-aqua"><i class="bi bi-truck"></i></span>
+            <div>
+              <h3 class="k-feature-title">Lorem ipsum, dolor sit amet consectetur adipisicing elit.</h3>
+              <p>Maxime veritatis ducimus id esse laudantium consequuntur deleniti labore, quidem, earum dolorem nam.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ INFRAESTRUCTURA ══
+       Galería en movimiento continuo (mismo sistema que los logos de
+       "Logros y resultados"): la lista se duplica para que el desplazamiento
+       no tenga cortes; la copia lleva aria-hidden. Se pausa con el cursor. -->
+  <section id="sec-infraestructura" aria-labelledby="t-infraestructura">
+    <div class="container-xxl padding-container pb-4">
+      <div class="eyebrow">Infraestructura</div>
+      <h2 id="t-infraestructura" class="k-h2">Lorem ipsum, dolor sit amet consectetur adipisicing elit.</h2>
+      <p class="k-lead mb-0">Maxime veritatis ducimus id esse laudantium consequuntur deleniti labore, quidem, earum dolorem nam, vero veniam similique impedit accusantium. Dolore earum doloribus tempora.</p>
+    </div>
+    <div class="k-gallery" aria-label="Galería de instalaciones">
+      <div class="k-gallery-track">
+        <ul class="k-gallery-list">
+          <li><img src="../img/infraestructura-1.jpg" alt="Instalaciones de manufactura de Laboratorios Kener" loading="lazy"></li>
+          <li><img src="../img/infraestructura-2.jpg" alt="Línea de producción farmacéutica" loading="lazy"></li>
+          <li><img src="../img/background-laboratory.jpg" alt="Laboratorio de control de calidad" loading="lazy"></li>
+          <li><img src="../img/infraestructura-3.jpg" alt="Área de producción de inyectables" loading="lazy"></li>
+          <li><img src="../img/background-laboratory-office.jpg" alt="Laboratorio y oficinas técnicas" loading="lazy"></li>
+        </ul>
+        <ul class="k-gallery-list" aria-hidden="true">
+          <li><img src="../img/infraestructura-1.jpg" alt="" loading="lazy"></li>
+          <li><img src="../img/infraestructura-2.jpg" alt="" loading="lazy"></li>
+          <li><img src="../img/background-laboratory.jpg" alt="" loading="lazy"></li>
+          <li><img src="../img/infraestructura-3.jpg" alt="" loading="lazy"></li>
+          <li><img src="../img/background-laboratory-office.jpg" alt="" loading="lazy"></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CALIDAD ══ -->
+  <section id="sec-calidad" aria-label="Calidad">
+    <div class="container-xxl padding-container">
+      <div class="eyebrow">Calidad</div>
+      <div class="row g-4 align-items-center">
+        <div class="col d-flex align-items-center span-border"><i class="bi bi-calendar-check-fill fs-2 text-primary p-3"></i><h3 class="k-quality-title">Certificación COFEPRIS en todos los procesos</h3></div>
+        <div class="col d-flex align-items-center span-border"><i class="bi bi-award-fill fs-2 text-primary p-3"></i><h3 class="k-quality-title">Buenas Prácticas de Fabricación (BPF)</h3></div>
+        <div class="col d-flex align-items-center span-border"><i class="bi bi-clock-fill fs-2 text-primary p-3"></i><h3 class="k-quality-title">Farmacovigilancia activa 24/7</h3></div>
+        <div class="col d-flex align-items-center"><i class="bi bi-flag-fill fs-2 text-primary p-3"></i><h3 class="k-quality-title">Distribución a nivel nacional</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CERTIFICACIONES Y ESTÁNDARES ══ -->
+  <section id="sec-certificaciones" class="pb-5" aria-labelledby="t-cert">
+    <div class="container-xxl padding-container">
+      <div class="eyebrow">Certificaciones</div>
+      <h2 id="t-cert" class="k-h2">Certificaciones y normas que respaldan cada lote</h2>
+      <div class="row row-cols-2 row-cols-md-4 g-4 align-items-center mt-2">
+        <div class="col text-center"><img src="../img/logo-cofepris.png" width="120" height="auto" alt="COFEPRIS"></div>
+        <div class="col text-center"><img src="../img/bpf-gvp-mra9napg.png" width="110" height="auto" alt="Buenas Prácticas de Fabricación (BPF)"></div>
+        <div class="col text-center"><img src="../img/iso-9001-certified-logo.png" width="140" height="auto" alt="ISO 9001"></div>
+        <div class="col text-center"><img src="../img/isoiec_17025-mra9fup5-sin-fondo.png" width="200" height="auto" alt="ISO/IEC 17025"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ INVESTIGACIÓN Y DESARROLLO ══ -->
+  <section id="prensa" aria-labelledby="t-prensa">
+    <div class="container-xxl padding-container">
+      <div class="eyebrow">Investigación y Desarrollo</div>
+      <h2 id="t-prensa" class="k-h2">Ciencia que avanza con la vida</h2>
+      <p>Un espacio para explorar ideas, hallazgos y conversaciones que acercan conocimiento relevante a quienes hacen avanzar la práctica médica y el entorno hospitalario.</p>
+      <div class="row g-4 mt-3">
+        <div class="col-md-4">
+          <article class="k-card news">
+            <img src="../img/investigacion-blog.png" alt="Investigación farmacéutica en laboratorio">
+            <span class="tag-primary"><span class="dot"></span><span>Comunicado oficial</span></span>
+            <div class="body"><small class="text-muted">Septiembre 2026</small>
+              <h3 class="mt-1">Apex: conocimiento que conecta a la comunidad médica.</h3>
+              <p class="small-news text-muted">La expansión responde a la creciente demanda de medicamentos de uso hospitalario.</p>
+              <div class="text-end"><a href="#" class="link-primary">Leer más <i class="bi bi-arrow-right-short"></i></a></div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="k-card news">
+            <img src="../img/gemini_generated_image_xduejzxduejzxdue-mrajwsuy.png" alt="Ilustración del proceso de fibrinólisis">
+            <span class="tag-primary"><span class="dot"></span><span>Investigación</span></span>
+            <div class="body"><small class="text-muted">Octubre 2026</small>
+              <h3 class="mt-1">Fibrinólisis: comprender un proceso clave en el equilibrio hemostático.</h3>
+              <p class="small-news text-muted">La expansión responde a la creciente demanda de medicamentos de uso hospitalario.</p>
+              <div class="text-end"><a href="#" class="link-primary">Leer más <i class="bi bi-arrow-right-short"></i></a></div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="k-card news">
+            <img src="../img/quirofano-hospital.jpg" alt="Quirófano hospitalario">
+            <span class="tag-primary"><span class="dot"></span><span>Reconocimiento</span></span>
+            <div class="body"><small class="text-muted">Julio 2026</small>
+              <h3 class="mt-1">El hospital que sigue: conocimiento, especialización y nuevas capacidades.</h3>
+              <p class="small-news text-muted">La expansión responde a la creciente demanda de medicamentos de uso hospitalario.</p>
+              <div class="text-end"><a href="#" class="link-primary">Leer más <i class="bi bi-arrow-right-short"></i></a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="text-center mt-5"><a href="#" class="btn btn-outline-primary rounded-pill px-4">Ver todas las noticias <i class="bi bi-arrow-right-short"></i></a></div>
+    </div>
+  </section>
+
+  <!-- ══ DISTRIBUCIÓN ══ -->
+  <section id="sec-distribucion" aria-labelledby="t-distribucion">
+    <div class="container-xxl padding-container">
+      <div class="eyebrow">Distribución</div>
+      <h2 id="t-distribucion" class="k-h2 mb-4">Lorem ipsum dolor sit amet consectetur adipisicing elit.</h2>
+      <div class="row g-4">
+        <div class="col-12 col-md-6">
+          <div class="k-feature">
+            <span class="k-feature-ic border-sky"><i class="bi bi-radar"></i></span>
+            <div>
+              <h3 class="k-feature-title">Productos inyectables estériles y de uso hospitalario</h3>
+              <p>Soluciones en viales y ampolletas, productos liofilizados y medicamentos de uso hospitalario en áreas especializadas.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <div class="k-feature">
+            <span class="k-feature-ic border-sky"><i class="bi bi-globe-americas"></i></span>
+            <div>
+              <h3 class="k-feature-title">Lorem ipsum, dolor sit amet consectetur adipisicing elit.</h3>
+              <p>Maxime veritatis ducimus id esse laudantium consequuntur deleniti labore, quidem, earum dolorem nam.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <div class="k-feature">
+            <span class="k-feature-ic border-sky"><i class="bi bi-geo"></i></span>
+            <div>
+              <h3 class="k-feature-title">Lorem ipsum, dolor sit amet consectetur adipisicing elit.</h3>
+              <p>Maxime veritatis ducimus id esse laudantium consequuntur deleniti labore, quidem, earum dolorem nam.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <div class="k-feature">
+            <span class="k-feature-ic border-sky"><i class="bi bi-truck"></i></span>
+            <div>
+              <h3 class="k-feature-title">Lorem ipsum, dolor sit amet consectetur adipisicing elit.</h3>
+              <p>Maxime veritatis ducimus id esse laudantium consequuntur deleniti labore, quidem, earum dolorem nam.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PRESENCIA ══
+       Mapa SVG generado por js/kener-mapa.js. Estados resaltados: atributo
+       data-estados (ids en el encabezado de kener-mapa.js). PROTOTIPO: la
+       lista definitiva de estados con presencia está pendiente de definir. -->
+  <section id="sec-presencia" aria-labelledby="t-presencia">
+    <div class="container-xxl padding-container">
+      <div class="eyebrow">Presencia</div>
+      <h2 id="t-presencia" class="k-h2">Lorem ipsum dolor sit amet consectetur adipisicing elit.</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem corporis perferendis iusto quas molestias voluptas, fugit beatae ullam minima facere aliquid, ut laudantium temporibus provident sed expedita adipisci incidunt dolor.</p>
+      <div class="row g-4 mt-3 align-items-center">
+        <div class="col-12 col-lg-8">
+          <figure class="k-map" data-k-map data-estados="bcn,son,chh,nle,jal,gua,cmx,pue,ver,yuc"
+                  data-ajustes="cmx:-46:18,pue:14:30,ver:-22:-62,gua:-4:-10,jal:-8:10,bcn:18:0">
+            <img src="../img/mexico-map-with-states-divisions.png" class="img-fluid" alt="Mapa de México">
+          </figure>
+          <p class="k-map-credit">Mapa base: <a href="https://github.com/VictorCazanave/svg-maps" target="_blank" rel="noopener">svg-maps</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p>
+        </div>
+        <div class="col-12 col-lg-4">
+          <div class="k-statement card-secondary border-left-sky">
+            <h3>Lorem, ipsum dolor sit amet consectetur.</h3>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Asperiores perferendis porro iste dolorum doloremque reprehenderit quisquam voluptas dignissimos, optio laudantium, vero minus pariatur laboriosam quaerat deleniti rerum aliquam dolore placeat.</p>
+          </div>
+        </div>
+      </div>
+
+      <h3 id="t-eventos" class="k-h2 mt-5">Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+      <div class="row g-4 mt-1">
+        <div class="col-md-4">
+          <article class="k-card news">
+            <img src="../img/evento-jornadas-academicas-abc.png" alt="Jornadas Académicas ABC 2026">
+            <span class="tag-secondary m-3"><span class="dot"></span><span>Evento</span></span>
+            <div class="body"><small class="text-muted">Octubre 2026</small>
+              <h3 class="mt-1">Jornadas Académicas ABC 2026</h3>
+              <p class="small-news text-muted">Los pasados 2 y 3 de octubre tuvimos el honor de ser patrocinadores del curso de RCP en el Centro de Estudios del Hospital ABC.</p>
+              <div class="text-end"><a href="#" class="link-primary">Leer más <i class="bi bi-arrow-right-short"></i></a></div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="k-card news">
+            <img src="../img/5-simposio-sepsis-aguascalientes.png" alt="5.º Simposio de la sepsis en Aguascalientes">
+            <span class="tag-secondary m-3"><span class="dot"></span><span>Evento</span></span>
+            <div class="body"><small class="text-muted">Septiembre 2026</small>
+              <h3 class="mt-1">5.º Simposio de la sepsis en Aguascalientes</h3>
+              <p class="small-news text-muted">Participamos como apoyo oficial con el objetivo de contribuir a que la comunidad médica y dedicada a la salud en México esté lo más actualizada posible en el manejo de la sepsis.</p>
+              <div class="text-end"><a href="#" class="link-primary">Leer más <i class="bi bi-arrow-right-short"></i></a></div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-4">
+          <article class="k-card news">
+            <img src="../img/amet-2026.png" alt="Congreso AMETD 2026">
+            <span class="tag-secondary m-3"><span class="dot"></span><span>Evento</span></span>
+            <div class="body"><small class="text-muted">Agosto 2026</small>
+              <h3 class="mt-1">AMETD</h3>
+              <p class="small-news text-muted">Participamos en el Congreso AMETD de dolor y cuidados paliativos, en el que se otorgaron 15 becas a nuevos doctores y doctoras.</p>
+              <div class="text-end"><a href="#" class="link-primary">Leer más <i class="bi bi-arrow-right-short"></i></a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="text-center mt-5"><a href="eventos.html" class="btn btn-outline-primary rounded-pill px-4">Ver más eventos <i class="bi bi-arrow-right-short"></i></a></div>
+    </div>
+  </section>
+
+  <!-- ══ CONTACTO ══ -->
+  <section id="contacto" aria-labelledby="t-contacto">
+    <div class="container-xxl k-band mb-5">
+      <div class="eyebrow">Contacto</div>
+      <div class="row g-4 mt-2">
+        <div class="col-lg-6">
+          <div class="contact-info">
+            <h2 id="t-contacto" class="text-white">Exploremos hasta dónde podemos avanzar juntos.</h2>
+            <p style="opacity:.85">Reunimos experiencia, capacidades y conocimiento para participar en distintos retos del entorno farmacéutico, hospitalario y de salud. Si quieres conocer más sobre nuestras soluciones, establecer una relación comercial o explorar oportunidades de colaboración, estamos listos para escucharte.</p>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <a class="contact-item mt-4" href="mailto:contacto@kener.com.mx"><i class="bi bi-envelope-fill"></i><span><small>Dirección médica</small><b>contacto@kener.com.mx</b></span></a>
+          <a class="contact-item mt-4" href="mailto:nuevosnegocios@kener.com.mx"><i class="bi bi-people-fill"></i><span><small>Nuevos Negocios</small><b>nuevosnegocios@kener.com.mx</b></span></a>
+          <a class="contact-item mt-4" href="#"><i class="bi bi-shield-fill-plus"></i><span><small>Farmacovigilancia</small><b>Reportar un evento adverso</b></span></a>
+          <div class="contact-item mt-4"><i class="bi bi-telephone-fill"></i>
+            <span><small>Línea directa</small>
+              <a href="mailto:farmacovigilancia@kener.com.mx" class="d-block"><b>farmacovigilancia@kener.com.mx</b></a>
+              <a href="tel:5550954940" class="d-block"><b>(55) 50 95 49 40</b></a>
+              <a href="tel:8005353637" class="d-block"><b>(800) LF KENER (5353637)</b></a>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="k-footer">
+    <div class="container-xxl">
+      <div class="row g-4">
+        <div class="col-6 col-lg-3"><h4>Conoce Kener</h4><ul><li><a href="quienes-somos.html">Quiénes somos</a></li><li><a href="especialidades.html">Especialidades</a></li><li><a href="portafolio.html">Portafolio</a></li><li><a href="eventos.html">Eventos</a></li><li><a href="noticias.html">Noticias / Prensa</a></li></ul></div>
+        <div class="col-6 col-lg-3"><h4>Atención</h4><ul><li><a href="#contacto">Contacto clínico</a></li><li><a href="farmacovigilancia.html">Farmacovigilancia</a></li><li><a href="bolsa-de-trabajo.html">Talento Kener</a></li><li><a href="#" target="_blank" rel="noopener">Portal de proveedores</a></li><li><a href="aviso-de-privacidad.html">Aviso de privacidad</a></li></ul></div>
+        <div class="col-lg-6 text-lg-end">
+          <img src="../img/logo/Logo Kener (2).svg" alt="Laboratorios Kener" style="height:56px;width:auto" class="mb-3">
+          <div class="social"><a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a><a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a><a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a></div>
+        </div>
+      </div>
+    </div>
+    <div class="k-legal">
+      <div class="container-xxl d-flex flex-wrap justify-content-between gap-2">
+        <span>© 2026 Laboratorios Kener®. Todos los derechos reservados.</span>
+        <span><!-- TODO: logotipo Vazol --> Parte de Grupo Vazol</span>
+      </div>
+    </div>
+  </footer>
+  <!-- defer: se descargan en paralelo sin bloquear la lectura de la página; se ejecutan en este orden -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="../js/home.js" defer></script>
+  <script src="../js/kener-motion.js" defer></script>
+  <script src="../js/kener-mapa.js" defer></script>
+</body>
+</html>

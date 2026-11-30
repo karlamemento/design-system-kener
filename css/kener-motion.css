@@ -190,20 +190,8 @@ html.k-intro-out body::after{animation:none; opacity:0; transform:translateY(-18
 
 
 /* 8. TIMELINE CON PROGRESO ───────────────────────────────────────────
-   La línea se "llena" con el scroll y cada hito se enciende al pasar.  */
-.js-motion .timeline{position:relative;}
-.js-motion .timeline::after{
-  content:""; position:absolute; left:-2px; top:0; bottom:0; width:2px;
-  background:linear-gradient(to bottom, var(--sec-sky-blue), var(--sec-aquamarine));
-  transform:scaleY(var(--tl, 0)); transform-origin:top center;
-  border-radius:2px;
-}
-.js-motion .timeline li::before{transition:background-color 400ms ease, box-shadow 400ms ease, scale 400ms var(--motion-ease);}
-.js-motion .timeline li.is-active::before{
-  background:var(--sec-sky-blue);
-  box-shadow:0 0 0 5px var(--bg), 0 0 0 9px rgba(0,191,255,.18);
-  scale:1.1;
-}
+   La línea del tiempo alternada (.k-timeline) se anima en la sección 13.
+   (La versión anterior, .timeline, se retiró el 30/11/2026: ya no se usa.) */
 
 
 /* 9. FONDOS VIVOS ───────────────────────────────────────────────────── */
@@ -301,3 +289,39 @@ html.js-motion:not(.k-motion-ready) .hero-video-toggle{opacity:0;}
   transition-delay:var(--reveal-delay, 0ms);
 }
 .js-motion .reveal-on-scroll[data-reveal="soft"].is-visible{translate:0 0; scale:1;}
+
+
+/* 13. QUIÉNES SOMOS ─────────────────────────────────────────────────────
+   Línea del tiempo: la línea central se dibuja con el scroll y cada evento
+   aparece cuando la línea lo alcanza, deslizándose desde su lado
+   (izquierda / derecha), en orden cronológico.                           */
+.js-motion .k-timeline::after{transform:scaleY(var(--tl, 0));}
+.js-motion .k-tl-item{
+  opacity:0;
+  transition:opacity 900ms var(--motion-soft), translate 1100ms var(--motion-soft);
+}
+.js-motion .k-tl-item:nth-child(odd){translate:-28px 0;}
+.js-motion .k-tl-item:nth-child(even){translate:28px 0;}
+.js-motion .k-tl-item.is-shown{opacity:1; translate:0 0;}
+@media (max-width: 991.98px){
+  .js-motion .k-tl-item:nth-child(odd),
+  .js-motion .k-tl-item:nth-child(even){translate:20px 0;}
+  .js-motion .k-tl-item.is-shown{translate:0 0;}
+}
+.js-motion .k-tl-item::before{scale:.4; transition:scale 600ms var(--motion-ease), background-color 400ms ease, border-color 400ms ease, box-shadow 400ms ease;}
+.js-motion .k-tl-item.is-active::before{scale:1;}
+
+/* Mapa: los estados con presencia se encienden en cascada y después
+   aparecen sus nombres. --i lo asigna js/kener-mapa.js                    */
+.js-motion .k-map .k-map-state.is-active{
+  fill:#D9EAF1;
+  transition:fill 700ms var(--motion-soft) calc(var(--i, 0) * 110ms);
+}
+.js-motion .k-map.is-lit .k-map-state.is-active{fill:var(--primary);}
+.js-motion .k-map.is-lit .k-map-state.is-active:hover{fill:var(--sec-jeans-blue); transition-delay:0ms;}
+.js-motion .k-map-label{
+  opacity:0; translate:0 6px;
+  transition:opacity 600ms var(--motion-soft), translate 700ms var(--motion-soft);
+  transition-delay:calc(400ms + var(--i, 0) * 110ms);
+}
+.js-motion .k-map.is-lit .k-map-label{opacity:1; translate:0 0;}

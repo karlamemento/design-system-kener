@@ -37,32 +37,6 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll(".stat").forEach(stat => observer.observe(stat));
 });
 
-/*Animaciones sección: Quiénes somos*/
-document.addEventListener("DOMContentLoaded", () => {
-  const timelineItems = document.querySelectorAll(".timeline li");
-
-  const observerOptions = {
-    root: null,
-    threshold: 0.2 // Se activa cuando al menos el 20% del elemento es visible
-  };
-
-  const observer = new IntersectionObserver((entries, observer) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("visible");
-        
-        // Opcional: Si quieres que la animación ocurra una sola vez y no se repita al subir/bajar
-        // observer.unobserve(entry.target);
-      }
-    });
-  }, observerOptions);
-
-  timelineItems.forEach((item, index) => {
-  // Añade un retraso progresivo basado en su posición (0.15s, 0.3s, 0.45s...)
-  item.style.transitionDelay = `${index * 0.15}s`;
-  observer.observe(item);
-  });
-});
 /*Hero v2: video de fondo
   - Entra con fade solo cuando realmente empieza a reproducirse.
   - Si falla (Drive bloquea, red lenta, formato no soportado) se queda

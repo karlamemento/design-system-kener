@@ -124,6 +124,15 @@
     markReveal($$('#sec-certificaciones .row-cols-md-4 > .col'), 'fade');
     markReveal($$('#sec-confianza .row > .col'));
     markReveal($$('#sec-video .row > [class*="col-"]'));
+    // Quiénes somos
+    markReveal($$('.k-statement, .k-values > li'));
+    markReveal($$('#sec-equipo-kener .k-team-group, #sec-equipo-kener .k-team-card'));
+    markReveal($$('#sec-manufactura .row > [class*="col-"], #sec-distribucion .row > [class*="col-"]'));
+    markReveal($$('.k-gallery'), 'fade');
+    markReveal($$('#sec-calidad .row > .col, #sec-certificaciones .row > .col'));
+    markReveal($$('.k-map'), 'fade');
+    markReveal($$('#sec-lanzamientos .row > [class*="col-"]'));
+    markReveal($$('.card-medicamento, .accordion-item'));
     markReveal($$('#sec-especialidades .row > [class*="col-"]'));
     markReveal($$('#logros .row > [class*="col-"], .logo-marquee-container'));
     markReveal($$('#quienes-somos .value'));
@@ -143,6 +152,7 @@
     setPx('.hero .glass-card', '0.1');
     setPx('.hero-dna', '0.18');
     setPx('.hero-video-media', '0.16');       // el video se desplaza más lento que la página
+    setPx('.hero-page .frame', '0.04');
     setPx('.hero-video-content', '0.07');
     $$('.team-photo > img').forEach(img => { if (!img.dataset.parallax) img.dataset.parallax = '0.07'; });
 
@@ -150,7 +160,7 @@
     if (finePointer) {
       $$('.hero .btn, .cta-cat .btn, main .text-center.mt-5 .btn, .k-nav .btn-gradient, .k-form .btn-primary')
         .forEach(b => b.classList.add('k-magnetic'));
-      $$('.k-card, .card-secondary, .stat, .finder').forEach(c => c.classList.add('k-spot'));
+      $$('.k-card, .card-secondary, .stat, .finder, .k-feature').forEach(c => c.classList.add('k-spot'));
     }
 
     // Forzar el cálculo del estado oculto y devolver las transiciones
@@ -222,6 +232,7 @@
       ['.eyebrow', 0],
       ['h1', 100],
       ['.col-lg-6 > img', 250],
+      ['.frame', 250],
       ['.col-6:first-child .frame', 150],
       ['.col-6:last-child .frame', 320],
       ['.col-lg-6 > p', 450],
@@ -326,7 +337,7 @@
       header.appendChild(progressBar);
     }
     parallaxEls = $$('[data-parallax]').map(el => ({ el, speed: parseFloat(el.dataset.parallax) || 0 }));
-    timelines = $$('.timeline').map(el => ({ el, items: $$('li', el) }));
+    timelines = $$('.k-timeline').map(el => ({ el, items: $$(':scope > li', el) }));
   }
 
   function update() {
@@ -362,7 +373,11 @@
       const r = el.getBoundingClientRect();
       const p = clamp((vh * 0.65 - r.top) / r.height, 0, 1);
       el.style.setProperty('--tl', p.toFixed(4));
-      items.forEach(li => li.classList.toggle('is-active', (li.offsetTop + 8) / r.height <= p));
+      items.forEach(li => {
+        const reached = (li.offsetTop + 24) / r.height <= p;
+        li.classList.toggle('is-active', reached);   // el punto sigue a la línea (sube y baja)
+        if (reached) li.classList.add('is-shown');   // la tarjeta aparece una sola vez
+      });
     });
 
     lastY = y;

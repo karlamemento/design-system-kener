@@ -118,6 +118,7 @@ h1,h2,h3,h4,h5,h6{font-family:var(--font-text-title); font-weight:700; letter-sp
 section:first-of-type{border-top:none;}
 .container-xxl{max-width:1200px;}
 p{font-size: 20px;}
+li{font-size: 20px;}
 
 
 .text-bricolage{font-family:var(--font-text-title);}
@@ -173,6 +174,7 @@ p{font-size: 20px;}
 .bg-primary-pale{background-color:var(--primary-pale) !important;}
 .card-primary{background:var(--grad-cielo) !important;}
 .card-secondary{background:var(--bg); border:none;}
+
 .card-secondary-lg{background:var(--bg); border:none;}
 .bg-aqua{background-color:var(--sec-aquamarine) !important;}
 .bg-sky{background-color:var(--sec-sky-blue) !important;}
@@ -188,6 +190,8 @@ p{font-size: 20px;}
 .card-border-grad{border-bottom:5px solid var(--primary) !important;}
 .page-link{color:var(--primary) !important;}
 .link-primary{color:var(--primary) !important; text-decoration-color:var(--primary) !important ;}
+.accordion-button{color:var(--primary) !important; font-weight: 800 !important;}
+
 
 
 /* Fondo vívido para que el efecto glass destaque (antes: var(--sec-sky)100%) */
@@ -363,6 +367,7 @@ footer{color:var(--ink-soft);}
 .esp-SNC{background-color:#3f2683;}
 .esp-urgencias{background-color:#ab182d;}
 
+
 /* ────────────────────────────────────────────────────────────────────
    6. Páginas Web
    ──────────────────────────────────────────────────────────────────── *
@@ -378,8 +383,8 @@ footer{color:var(--ink-soft);}
 .hero{padding:56px 0 72px; position:relative; overflow:hidden; padding:56px 0 72px; position:relative; overflow:hidden; }
 .hero h1{font-size:clamp(2.4rem,5vw,3.6rem); line-height:1.05; letter-spacing:-.02em; font-weight:700;}
 .hero h1 span{font-weight:300; color:var(--primary);}
-.frame{position:relative; overflow:hidden; border-radius:150px 150px 150px 150px; height:540px; box-shadow:var(--shadow-mid);}
-.frame.alt{border-radius:26px 150px 26px 150px; margin-top:56px;}
+.frame{position:relative; overflow:hidden; border-radius:90px; height:540px; box-shadow:var(--shadow-mid);}
+.frame.alt{border-radius:150px 150px 150px 150px; margin-top:56px;}
 .frame img{width:100%; height:100%; object-fit:cover; display:block;}
 .frame .tag-primary{position:absolute; background:rgba(255,255,255,.88); box-shadow:var(--shadow-soft);}
 .t-top{top:28px; left: -50px;; white-space:nowrap;}
@@ -449,6 +454,7 @@ footer{color:var(--ink-soft);}
 .card-esp{padding:36px; display:flex; flex-direction:column; justify-content:space-between; background:var(--grad-ice); border:1px solid #fff; border-radius:var(--r-lg); box-shadow:var(--shadow-soft);}
 .card-secondary img{width:min(260px,70%); filter:drop-shadow(0 18px 28px rgba(0,90,123,.2));}
 .card-secondary-lg img{width:min(200px,70%); filter:drop-shadow(0 18px 28px rgba(0,90,123,.2));}
+.card-medicamento{background:var(--bg); border:none;  }
 .img-card{width:min(260px,70%); filter:drop-shadow(0 18px 28px rgba(0,90,123,.2));}
 .esp-row{display:flex; align-items:center; gap:18px; padding:18px 22px; border-radius:var(--r-md); border-bottom:5px solid var(--primary); transition:transform .2s, box-shadow .2s; color:inherit; text-decoration:none;}
 .esp-row:hover{transform:translateY(-3px); box-shadow:var(--shadow-mid); color:inherit;}
@@ -480,13 +486,9 @@ footer{color:var(--ink-soft);}
 .team-photo{border-radius:26px 150px 26px 26px; overflow:hidden; box-shadow:var(--shadow-mid); aspect-ratio:4/4.4;}
 .team-photo img{width:100%; height:100%; object-fit:cover;}
 
-.timeline{list-style:none; margin:0; padding:0 0 0 30px; border-left:2px solid var(--primary);}
-.timeline li{position:relative; padding-bottom:26px;}
-.timeline li::before{content:""; position:absolute; left:-39px; top:4px; width:16px; height:16px; border-radius:50%; background:var(--primary); box-shadow:0 0 0 5px var(--bg);}
-.timeline b{font:700 1.05rem var(--font-text-title); color:var(--sec-sky-blue);}
 .value{text-align:center;}
 .value .ic{width:72px; height:72px; margin:0 auto 12px; border-radius:50%; border:1.5px solid var(--sec-sky-blue); display:grid; place-items:center; font-size:1.6rem; color:var(--primary); background:#fff;}
-.value h3{font-size:1.05rem;}
+.value h3{font-size:1.6rem;}
 
 /* CTA CATÁLOGO */
 .cta-cat{background:linear-gradient(120deg,var(--sec-dark-blue),var(--primary) 55%,var(--sec-jeans-blue)); color:#fff; padding:56px 0;}
@@ -819,57 +821,6 @@ body {
   }
 }
 
-/*Animaciones sección Quiénes somos
- Estructura general de la Timeline */
-.timeline {
-  list-style: none;
-  padding-left: 1.5rem;
-  position: relative;
-}
-
-
-/* Cada elemento de la lista (Estado inicial oculto) */
-.timeline li {
-  position: relative;
-  margin-bottom: 2rem;
-  opacity: 0;
-  transform: translateY(30px);
-  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-}
-
-/* Estado final cuando el JS detecta que es visible en pantalla */
-.timeline li.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* Punto indicador en cada año 
-.timeline li::after {
-  content: '';
-  position: absolute;
-  left: -1.32rem;
-  top: 0.25rem;
-  width: 12px;
-  height: 12px;
-  border-radius: 50%;
-  background-color: var(--primary, #005A7B);
-  border: 2px solid #FFFFFF;
-  box-shadow: 0 0 0 2px var(--primary-pale, #B5CCD6);
-  transition: background-color 0.3s ease;
-}*/
-
-/* Efecto hover opcional en los puntos */
-.timeline li:hover::after {
-  background-color: var(--sec-sky-blue, #00bfff);
-}
-
-/* Estilo para los años (etiquetas b) */
-.timeline b {
-  color: var(--primary, #005A7B);
-  font-size: 1.15rem;
-  display: inline-block;
-  margin-bottom: 0.25rem;
-}
 /* ════════════════════════════════════════════════════════════════════
    HERO v2 — Una columna centrada con video de fondo (11/11/2026)
    HTML: index.html → bloque "HERO v2". Lógica del video: js/home.js.
@@ -1049,3 +1000,225 @@ body {
 @media (max-width: 991.98px){
   .k-nav .nav-link:not(.nav-link-portal):not(.dropdown-toggle)::after{left:0; right:auto; width:28px;}
 }
+
+/* ════════════════════════════════════════════════════════════════════
+   PÁGINA QUIÉNES SOMOS (30/11/2026)
+   Componentes reutilizables: .hero-page, .k-timeline, .k-statement,
+   .k-values, .k-team-card, .k-feature, .k-gallery, .k-map.
+   Las animaciones viven en css/kener-motion.css (sección 13).
+   ════════════════════════════════════════════════════════════════════ */
+
+/* — Hero de páginas internas — */
+.hero-page .frame{height:520px;}
+.hero-chip-ic{
+  width:48px; height:48px; flex-shrink:0; border-radius:50%;
+  display:grid; place-items:center; background:#fff; color:var(--primary);
+  box-shadow:var(--shadow-soft);
+}
+
+/* — Línea del tiempo alternada — */
+.k-timeline{
+  --tl-gap:56px;                       /* distancia de cada tarjeta a la línea */
+  position:relative; list-style:none; margin:56px 0 0; padding:0;
+}
+.k-timeline::before,                    /* línea base */
+.k-timeline::after{                     /* línea de progreso (se llena con el scroll) */
+  content:""; position:absolute; top:0; bottom:0; left:50%;
+  width:3px; margin-left:-1.5px; border-radius:3px;
+}
+.k-timeline::before{background:var(--primary-pale); opacity:.6;}
+.k-timeline::after{
+  background:linear-gradient(to bottom, var(--sec-sky-blue), var(--sec-aquamarine));
+  transform:scaleY(var(--tl, 1)); transform-origin:top center;
+}
+.k-tl-item{
+  position:relative; width:calc(50% - var(--tl-gap));
+  min-height:150px; margin-bottom:24px; padding:22px 26px;
+  background:rgba(255,255,255,.78); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
+  border:1px solid #fff; border-radius:var(--r-md); box-shadow:var(--shadow-soft);
+}
+.k-tl-item:nth-child(odd){margin-right:auto; text-align:right;}
+.k-tl-item:nth-child(even){margin-left:auto;}
+.k-tl-item + .k-tl-item{margin-top:-64px;}   /* escalonado: cada evento arranca a media altura del anterior */
+.k-tl-item::before{                          /* punto sobre la línea */
+  content:""; position:absolute; top:28px; width:18px; height:18px; border-radius:50%;
+  background:#fff; border:3px solid var(--primary-pale);
+  transition:background-color 400ms ease, border-color 400ms ease, box-shadow 400ms ease;
+}
+.k-tl-item:nth-child(odd)::before{right:calc(-1 * var(--tl-gap) - 9px);}
+.k-tl-item:nth-child(even)::before{left:calc(-1 * var(--tl-gap) - 9px);}
+.k-tl-item.is-active::before{
+  background:var(--sec-sky-blue); border-color:#fff;
+  box-shadow:0 0 0 6px rgba(0,191,255,.18);
+}
+.k-tl-year{
+  display:inline-block; padding:4px 14px; border-radius:50px;
+  background:var(--primary); color:#fff;
+  font:700 .95rem/1.2 var(--font-text-title); letter-spacing:.02em;
+}
+.k-tl-title{font-size:1.1rem; margin:12px 0 4px;}
+.k-tl-item p{margin:10px 0 0; font-size:16px; color:var(--ink-soft);}
+.k-tl-title + p{margin-top:4px;}
+
+@media (max-width: 991.98px){
+  .k-timeline{--tl-gap:0px; padding-left:44px;}
+  .k-timeline::before, .k-timeline::after{left:14px;}
+  .k-tl-item, .k-tl-item:nth-child(odd), .k-tl-item:nth-child(even){
+    width:100%; margin:0 0 18px; text-align:left; min-height:0;
+  }
+  .k-tl-item + .k-tl-item{margin-top:0;}
+  .k-tl-item:nth-child(odd)::before, .k-tl-item:nth-child(even)::before{left:-39px; right:auto;}
+}
+
+/* — Misión / Visión / Propósito — */
+.k-statement{border-radius:var(--r-md); padding:26px 28px; margin-bottom:18px;}
+.k-statement h3{font-size:1.35rem; margin-bottom:8px;}
+.k-statement p{margin:0;}
+
+/* — Valores (lista con ícono) — */
+.k-values{list-style:none; margin:0; padding:8px 0 0;}
+.k-values li{display:flex; gap:18px; padding:14px 0; border-bottom:1px solid var(--line);}
+.k-values li:last-child{border-bottom:none;}
+.k-values .ic{
+  width:64px; height:64px; flex-shrink:0; border-radius:50%;
+  display:grid; place-items:center; background:#fff;
+  border:1.5px solid var(--sec-sky-blue);
+  transition:transform 420ms var(--motion-ease), box-shadow 420ms ease;
+}
+.k-values .ic img{width:38px; height:38px; object-fit:contain;}
+.k-values li:hover .ic{transform:translateY(-4px) rotate(-4deg); box-shadow:0 12px 24px rgba(0,90,123,.12);}
+.k-values h3{font-size:1.15rem; margin:4px 0 6px;}
+.k-values p{font-size:16px; margin:0 0 4px; color:var(--ink-soft);}
+
+/* — Equipo — */
+.k-team-group{font-size:1.15rem; color:var(--primary); margin-bottom:18px;}
+.k-team-card{
+  border:none; border-radius:var(--r-lg); overflow:hidden; height:100%;
+  box-shadow:var(--shadow-soft);
+}
+/* anula la regla genérica ".card-secondary img" (pensada para íconos) */
+.k-team-card .k-team-photo{
+  width:100%; aspect-ratio:4 / 4.4; object-fit:cover; filter:none;
+  transition:transform 700ms var(--motion-ease), filter 500ms ease;
+}
+.js-motion .k-team-card:hover .k-team-photo,
+.k-team-card:hover .k-team-photo{transform:scale(1.04);}
+.k-team-name{font-size:1.1rem; margin-bottom:2px;}
+.k-team-role{font-size:14px; font-weight:500; color:var(--primary); margin-bottom:8px;}
+.k-team-card .card-text{font-size:15px; color:var(--ink-soft);}
+.k-team-social{display:flex; justify-content:flex-end; gap:6px;}
+.k-team-social .btn{width:36px; height:36px; padding:0; display:grid; place-items:center; font-size:15px;}
+/* Variante horizontal: foto a la izquierda */
+@media (min-width: 768px){
+  .k-team-card--h{flex-direction:row;}
+  .k-team-card--h .k-team-photo{width:36%; aspect-ratio:auto; height:auto; min-height:100%;}
+  .k-team-card--h .card-body{flex:1;}
+}
+
+/* — Tarjetas de capacidad (Manufactura, Distribución) — */
+.k-feature{
+  display:flex; gap:18px; height:100%; padding:26px;
+  background:rgba(255,255,255,.78); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
+  border:1px solid #fff; border-radius:var(--r-lg); box-shadow:var(--shadow-soft);
+  transition:transform 420ms var(--motion-ease), box-shadow 420ms ease, background-color 320ms ease;
+}
+.k-feature:hover{transform:translateY(-8px); box-shadow:0 20px 44px rgba(6,42,56,.13); background:#fff;}
+.k-feature-ic{
+  width:56px; height:56px; flex-shrink:0; border-radius:50%;
+  display:grid; place-items:center; background:#fff; color:var(--primary); font-size:1.5rem;
+  transition:transform 420ms var(--motion-ease);
+}
+.k-feature:hover .k-feature-ic{transform:translateY(-3px) rotate(-6deg);}
+.k-feature-title{font-size:1.15rem; margin:4px 0 6px;}
+.k-feature p{font-size:16px; margin:0; color:var(--ink-soft);}
+
+/* — Galería de infraestructura en movimiento — */
+.k-gallery{
+  overflow:hidden; width:100%;
+  -webkit-mask-image:linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+          mask-image:linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+}
+.k-gallery-track{
+  display:flex; width:max-content;
+  animation:scrollMarquee 50s linear infinite;   /* misma animación que los logos */
+}
+.k-gallery:hover .k-gallery-track{animation-play-state:paused;}
+.k-gallery-list{display:flex; gap:16px; margin:0; padding:0 8px; list-style:none; flex-shrink:0;}
+.k-gallery-list li{flex-shrink:0;}
+.k-gallery-list img{
+  height:360px; width:auto; display:block; border-radius:var(--r-lg);
+  box-shadow:var(--shadow-soft); transition:transform 600ms var(--motion-ease), filter 500ms ease;
+}
+.k-gallery-list li:hover img{transform:scale(1.02); filter:saturate(1.08);}
+@media (max-width: 767.98px){ .k-gallery-list img{height:240px;} }
+
+/* — Calidad — */
+.k-quality-title{font-size:1.05rem; margin:0;}
+
+/* — Mapa de presencia — */
+.k-map{margin:0;}
+.k-map-svg{width:100%; height:auto; display:block; overflow:visible;}
+.k-map-state{
+  fill:#D9EAF1; stroke:#fff; stroke-width:1; stroke-linejoin:round;
+  transition:fill 300ms ease;
+}
+.k-map-state:hover{fill:var(--primary-pale);}
+.k-map-state.is-active{fill:var(--primary);}
+.k-map-state.is-active:hover{fill:var(--sec-jeans-blue);}
+.k-map-label{
+  font:600 15px var(--font-text); fill:#fff; text-anchor:middle; dominant-baseline:middle;
+  paint-order:stroke; stroke:var(--primary-strong); stroke-width:3px; stroke-linejoin:round;
+  pointer-events:none;
+}
+.k-map-credit{font-size:12px; color:var(--ink-soft); margin:8px 0 0;}
+.k-map-credit a{color:inherit;}
+
+/* ════════════════════════════════════════════════════════════════════
+   HOME — Quiénes somos y Nuevos lanzamientos (30/11/2026)
+   ════════════════════════════════════════════════════════════════════ */
+/* Foto del equipo en formato horizontal junto a la introducción */
+.team-photo--wide{aspect-ratio:16 / 10; border-radius:26px 150px 26px 26px;}
+
+/* Eyebrow sobre fondos oscuros */
+.eyebrow--light{color:var(--sec-ice-blue);}
+
+/* — Nuevos lanzamientos (banda oscura de marca) — */
+.k-launches{
+  background:linear-gradient(120deg, var(--sec-dark-blue), var(--primary) 55%, var(--sec-jeans-blue));
+  background-size:220% 220%;
+  animation:kener-grad-drift 18s ease-in-out infinite alternate;
+}
+.k-launches-note{margin:28px 0 0; font-size:15px; color:rgba(255,255,255,.8);}
+
+/* — Tarjeta de producto (reutilizable en portafolio / especialidades) — */
+.k-product{
+  position:relative; height:100%;
+  display:flex; flex-direction:column;
+  padding:24px; border-radius:var(--r-lg);
+  background:var(--bg); box-shadow:var(--shadow-soft);
+  transition:transform 420ms var(--motion-ease), box-shadow 420ms ease;
+}
+.k-product:hover{transform:translateY(-8px); box-shadow:0 24px 48px rgba(6,42,56,.28);}
+.k-product .badge{align-self:flex-start; font-weight:500; letter-spacing:.02em;}
+.k-product-img{
+  display:block; width:min(220px, 70%); aspect-ratio:3 / 4; object-fit:contain;
+  margin:12px auto 16px;
+  filter:drop-shadow(0 18px 28px rgba(0,90,123,.2));
+  transition:transform 600ms var(--motion-ease);
+}
+.k-product:hover .k-product-img{transform:translateY(-6px) scale(1.04);}
+.k-product-name{font-size:1.35rem; color:var(--primary); margin:0 0 4px;}
+.k-product-active{font-size:16px; font-weight:500; color:var(--ink); margin:0;}
+.k-product-pres{font-size:15px; color:var(--ink-soft); margin:0 0 14px;}
+.k-product-foot{
+  margin-top:auto; padding-top:14px; border-top:1px solid var(--line);
+  display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;
+}
+.k-product-foot small{font-size:13px; color:var(--ink-soft);}
+.k-product-soon{font-size:14px; color:var(--ink-soft); font-style:italic;}
+
+/* — Ficha de medicamento: la tarjeta acompaña al acordeón al hacer scroll — */
+@media (min-width: 768px){
+  .card-medicamento{position:sticky; top:110px;}
+}
+.card-medicamento .k-product-img{width:min(260px, 80%);}
