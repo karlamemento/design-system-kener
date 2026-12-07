@@ -973,8 +973,11 @@ body {
   background:rgba(255,255,255,.96);
   backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px);
   box-shadow:var(--shadow-mid);
-  font-size:15px;
+  font-size:14px;                    /* mismo tamaño que .nav-link */
 }
+/* Los <li> del submenú no heredan el li{font-size:20px} global */
+.k-dropdown li,
+.k-dropdown .dropdown-item{font-size:14px;}
 .k-dropdown .dropdown-item{border-radius:10px; font-weight:500; transition:background-color 200ms ease, color 200ms ease, padding-left 250ms var(--motion-ease, ease);}
 .k-dropdown .dropdown-item:hover{padding-left:18px;}
 .k-dropdown .k-dropdown-portal{color:var(--primary); background:rgba(0,90,123,.06);}
@@ -1177,7 +1180,7 @@ body {
    HOME — Quiénes somos y Nuevos lanzamientos (30/11/2026)
    ════════════════════════════════════════════════════════════════════ */
 /* Foto del equipo en formato horizontal junto a la introducción */
-.team-photo--wide{aspect-ratio:16 / 10; border-radius:26px 150px 26px 26px;}
+.team-photo--wide{aspect-ratio:16 / 10; border-radius:26px;}
 
 /* Eyebrow sobre fondos oscuros */
 .eyebrow--light{color:var(--sec-ice-blue);}
@@ -1222,3 +1225,19 @@ body {
   .card-medicamento{position:sticky; top:110px;}
 }
 .card-medicamento .k-product-img{width:min(260px, 80%);}
+
+
+/* — Certificaciones (home): variante del slider de logos —
+   Vive dentro del container-xxl, como el de hospitales. Respeta el tamaño
+   original de cada sello (atributo width del HTML) y deja el mismo espacio
+   entre logos que en la unión de las dos listas, para que el bucle no salte. */
+.logo-marquee--certs{margin-top:2.5rem;}
+.logo-marquee--certs .logo-marquee-track{animation-duration:30s;}
+.logo-marquee--certs .logo-marquee-list{
+  min-width:0; justify-content:flex-start;
+  gap:5rem; padding-right:5rem;              /* padding-right = gap */
+}
+.logo-marquee--certs .logo-marquee-list img{max-height:none; height:auto;}
+@media (max-width: 767.98px){
+  .logo-marquee--certs .logo-marquee-list{gap:3rem; padding-right:3rem;}
+}

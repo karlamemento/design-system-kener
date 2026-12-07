@@ -39,7 +39,7 @@
                   <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
                   <li class="nav-item"><a class="nav-link" href="pages/especialidades.html">Especialidades</a></li>
                   <li class="nav-item"><a class="nav-link" href="pages/quienes-somos.html">Quiénes somos</a></li>
-                  <li class="nav-item"><a class="nav-link" href="#">Clientes</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#">Kener Academy</a></li>
                   <!-- "dropdown" en el <li> es obligatorio: posiciona el menú justo debajo de "Contacto" -->
                   <li class="nav-item dropdown">
                     <a class="nav-link dropdown-toggle" href="#" id="navContacto" role="button" data-bs-toggle="dropdown" aria-expanded="false">Contacto</a>
@@ -166,21 +166,41 @@
   </div>
 </section>
 
-  <!-- ══ CERTIFICACIONES Y ESTÁNDARES ══ -->
-  <section id="sec-certificaciones"class="pb-5" aria-labelledby="t-cert">
+  <!-- ══ CERTIFICACIONES Y ESTÁNDARES ══
+       Slider automático dentro del container-xxl (igual que los logos de
+       hospitales en "Logros y resultados"), con el tamaño original de cada sello.
+       Cada lista repite los 4 sellos dos veces para llenar el ancho; la segunda
+       lista es la copia que hace el bucle continuo (aria-hidden).
+       Para agregar un sello: añádelo en ambas listas. -->
+  <section id="sec-certificaciones" class="pb-5" aria-labelledby="t-cert">
     <div class="container-xxl padding-container">
       <div class="eyebrow">Certificaciones</div>
-      <h2 id="t-esp" class="k-h2">Nuestra experiencia nos respalda</h2>
-      <p class="k-lead mb-5">Certificaciones y normas que respaldan cada lote.</p>
-        <div class="row g-4 align-items-center">
-          <div class="col-lg-9"><div class="row row-cols-2 row-cols-md-4 g-3">
-            <div class="col d-flex align-items-center gap-3"><img src="img/logo-cofepris.png" width="120px" height="auto" alt="Certificación COFEPRIS en todos los procesos"><span class="small fw-medium"></span></div>
-            <div class="col d-flex align-items-center gap-3"><img src="img/bpf-gvp-mra9napg.png" width="110px" height="auto" alt="Buenas Prácticas de Fabricación (BPF)"><span class="small fw-medium"></span></div>
-            <div class="col d-flex align-items-center gap-3"><img src="img/iso-9001-certified-logo.png" width="140px" height="auto" alt="Certificación ISO-9001"><span class="small fw-medium"></span></div>
-            <div class="col d-flex align-items-center gap-3"><img src="img/isoiec_17025-mra9fup5-sin-fondo.png" width="200px" height="auto" alt="Certificación ISO-/IEC"></span><span class="small fw-medium"></span></div>
-          </div>
+      <h2 id="t-cert" class="k-h2">Nuestra experiencia nos respalda</h2>
+      <p class="k-lead mb-0">Certificaciones y normas que respaldan cada lote.</p>
+      <div class="logo-marquee-container logo-marquee--certs" aria-label="Certificaciones y normas de Laboratorios Kener">
+        <div class="logo-marquee-track">
+        <ul class="logo-marquee-list list-unstyled mb-0">
+          <li><img src="img/logo-cofepris.png" width="120" alt="Certificación COFEPRIS en todos los procesos" loading="lazy"></li>
+          <li><img src="img/bpf-gvp-mra9napg.png" width="110" alt="Buenas Prácticas de Fabricación (BPF)" loading="lazy"></li>
+          <li><img src="img/iso-9001-certified-logo.png" width="140" alt="Certificación ISO 9001" loading="lazy"></li>
+          <li><img src="img/isoiec_17025-mra9fup5-sin-fondo.png" width="200" alt="Acreditación ISO/IEC 17025" loading="lazy"></li>
+          <li><img src="img/logo-cofepris.png" width="120" alt="" loading="lazy"></li>
+          <li><img src="img/bpf-gvp-mra9napg.png" width="110" alt="" loading="lazy"></li>
+          <li><img src="img/iso-9001-certified-logo.png" width="140" alt="" loading="lazy"></li>
+          <li><img src="img/isoiec_17025-mra9fup5-sin-fondo.png" width="200" alt="" loading="lazy"></li>
+        </ul>
+        <ul class="logo-marquee-list list-unstyled mb-0" aria-hidden="true">
+          <li><img src="img/logo-cofepris.png" width="120" alt="" loading="lazy"></li>
+          <li><img src="img/bpf-gvp-mra9napg.png" width="110" alt="" loading="lazy"></li>
+          <li><img src="img/iso-9001-certified-logo.png" width="140" alt="" loading="lazy"></li>
+          <li><img src="img/isoiec_17025-mra9fup5-sin-fondo.png" width="200" alt="" loading="lazy"></li>
+          <li><img src="img/logo-cofepris.png" width="120" alt="" loading="lazy"></li>
+          <li><img src="img/bpf-gvp-mra9napg.png" width="110" alt="" loading="lazy"></li>
+          <li><img src="img/iso-9001-certified-logo.png" width="140" alt="" loading="lazy"></li>
+          <li><img src="img/isoiec_17025-mra9fup5-sin-fondo.png" width="200" alt="" loading="lazy"></li>
+        </ul>
         </div>
-        </div>
+      </div>
     </div>
   </section>
 
@@ -313,9 +333,11 @@
       <li><img src="img/abc-logo-mrafksny.webp" alt="Centro Médico ABC" width="auto" height="100"></li>
       <li><img src="img/medicasur-logo-mrafm44k.png" alt="Médica Sur" width="128" height="auto"></li>
       <li><img src="img/logo-tecsalud-mrafllbt.webp" alt="TecSalud" width="128" height="auto"></li>
+      <li><img src="img/christus-muguerza.png" alt="PEMEX" width="128" height="auto"></li>
       <li><img src="img/imss_logosimbolo-mraff2tm.png" alt="IMSS" width="auto" height="100"></li>
       <li><img src="img/issste_logo-mrafel0m.png" alt="ISSSTE" width="128" height="auto"></li>
       <li><img src="img/logo_petroleos_mexicanos-mrafjlhw.png" alt="PEMEX" width="128" height="auto"></li>
+      
     </ul>
     
     <!-- Grupo 2 de logos (Duplicado exacto para crear el efecto continuo sin cortes) -->
@@ -324,6 +346,7 @@
       <li><img src="img/abc-logo-mrafksny.webp" alt="" width="auto" height="100"></li>
       <li><img src="img/medicasur-logo-mrafm44k.png" alt="" width="128" height="auto"></li>
       <li><img src="img/logo-tecsalud-mrafllbt.webp" alt="" width="128" height="auto"></li>
+      <li><img src="img/christus-muguerza.png" alt="PEMEX" width="128" height="auto"></li>
       <li><img src="img/imss_logosimbolo-mraff2tm.png" alt="" width="auto" height="100"></li>
       <li><img src="img/issste_logo-mrafel0m.png" alt="" width="128" height="auto"></li>
       <li><img src="img/logo_petroleos_mexicanos-mrafjlhw.png" alt="" width="128" height="auto"></li>
@@ -346,7 +369,7 @@
           <p>Laboratorios Kener combina experiencia, innovación y manufactura nacional para ofrecer un portafolio farmacéutico de alta calidad, a la altura de las exigencias del sector hospitalario privado y de los profesionales de la salud comprometidos con la excelencia clínica.</p>
         </div>
         <div class="col-lg-6">
-          <div class="team-photo team-photo--wide"><img src="img/team-people-laboratory.jpg" alt="Equipo de Laboratorios Kener en planta"></div>
+          <div class="team-photo team-photo--wide"><img src="img/kener-equipo-directivo.png" alt="Equipo de Laboratorios Kener en planta"></div>
         </div>
       </div>
       <ol class="k-timeline">
